@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Rubrica JS</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+    <header class="container-fluid mb-5">
+        <div class="row">
+            <div class="col-12 text-center py-5">
+                <h1>Rubrica</h1>
+            </div>
+        </div>
+    </header>
+
+    <section class="container-fluid">
+        <div class="row vh-100">
+            <div class="col-12 col-md-3 text-center border-custom">
+                <h2>Funzionalità</h2>
+                <button id="showcontact" class="btn btn-custom">Show contacts</button>
+            </div>
+
+            <div class="col-12 col-md-3 text-center border-custom">
+                <h2>Aggiungi</h2>
+                <div class="row g-3 p-3">
+                    <div class="col-12">
+                        <label>Nome</label>
+                        <input type="text" class="form-control" id="nomeContatto">
+                    </div>
+                    <div class="col-12">
+                        <label>Num</label>
+                        <input type="number" class="form-control" id="numeroContatto">
+                    </div>
+                    <div class="col-12">
+                        <button id="addBtn" class="btn btn-custom w-100">
+                            <i class="fa-solid fa-plus"></i> Aggiungi
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-6 text-center">
+                <h2>Contatti</h2>
+                <div id="contactwrapper" class="row p-3">
+                    </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="https://kit.fontawesome.com/f3ac458cc7.js" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
